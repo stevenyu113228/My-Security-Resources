@@ -30,6 +30,7 @@
 ### Scan
 - [Dirsearch](https://github.com/maurosoria/dirsearch)
 - [Githack-python3](https://github.com/tigert1998/GitHack-py3)
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPLv3) autonomous AI penetration testing platform: 50+ offensive tools across web, cloud, AD and Kubernetes, self-hosted, the model never receives your real IPs or credentials.
 - [FFUF](https://github.com/ffuf/ffuf)
     - Fuzz sub-domain
         - `ffuf -c -w /usr/share/dnsrecon/subdomains-top1mil-20000.txt -u http://{domain.name}/ -H "Host: FUZZ.{domain.name}" -fs {normal_size}`
